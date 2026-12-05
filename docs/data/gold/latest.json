@@ -3,16 +3,16 @@
   "sourceUrl": "https://www.goodreturns.in/gold-rates/bangalore.html",
   "city": "Bangalore",
   "unit": "inr_per_gram",
-  "date": "2026-12-04",
-  "updatedAt": "2026-12-04T15:29:21.650Z",
-  "gold_24k": 12715,
-  "gold_22k": 11655,
-  "delta_24k": -278,
-  "delta_22k": -255,
+  "date": "2026-12-05",
+  "updatedAt": "2026-12-05T12:45:55.012Z",
+  "gold_24k": 13200,
+  "gold_22k": 12100,
+  "delta_24k": 485,
+  "delta_22k": 445,
   "spot": {
-    "xau_usd": 3716.65,
-    "usd_inr": 93.09,
-    "gold_24k_spot_inr_g": 11123.29,
-    "updatedAt": "2026-12-04T15:29:15Z"
+    "xau_usd": 3795.15,
+    "usd_inr": 93.07,
+    "gold_24k_spot_inr_g": 11355.88,
+    "updatedAt": "2026-12-05T12:45:46Z"
   }
 }
