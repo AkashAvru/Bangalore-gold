@@ -4,15 +4,15 @@
   "city": "Bangalore",
   "unit": "inr_per_gram",
   "date": "2026-12-17",
-  "updatedAt": "2026-12-16T22:28:43.508Z",
-  "gold_24k": 12775,
-  "gold_22k": 11710,
-  "delta_24k": 0,
-  "delta_22k": 0,
+  "updatedAt": "2026-12-17T10:40:29.997Z",
+  "gold_24k": 12764,
+  "gold_22k": 11700,
+  "delta_24k": -11,
+  "delta_22k": -10,
   "spot": {
-    "xau_usd": 3658.31,
-    "usd_inr": 92.08,
-    "gold_24k_spot_inr_g": 10830,
-    "updatedAt": "2026-12-16T22:28:36Z"
+    "xau_usd": 3678.74,
+    "usd_inr": 92.21,
+    "gold_24k_spot_inr_g": 10906.49,
+    "updatedAt": "2026-12-17T10:40:07Z"
   }
 }
